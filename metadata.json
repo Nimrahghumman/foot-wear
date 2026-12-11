@@ -1,0 +1,6 @@
+{
+  "name": "Zari & Noor — Pakistani Couture & Pret",
+  "description": "Luxury Pakistani women's clothing storefront featuring lawn, pret, festive, bridal, and unstitched collections with WhatsApp checkout, Fashion Assistant chatbot, and admin studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
